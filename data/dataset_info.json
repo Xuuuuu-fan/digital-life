@@ -1,0 +1,8 @@
+"echo_person": {
+    "file_name": "train_data.json",
+    "columns": {
+        "prompt": "instruction",
+        "query": "input",
+        "response": "output"
+    }
+}

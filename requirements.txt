@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlalchemy
+chromadb
+openai
+python-multipart
+python-dotenv
+pydantic
